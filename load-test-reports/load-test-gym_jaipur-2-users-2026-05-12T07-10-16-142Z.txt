@@ -1,0 +1,11 @@
+Simple Load Test Report
+=======================
+Successful users: 2
+Unsuccessful users: 0
+Average scrape time: 571ms
+Total scrape time: 923ms
+
+Users
+-----
+User 1: SUCCESSFUL | Time: 923ms | Reason: Returned 150 stored leads
+User 2: SUCCESSFUL | Time: 219ms | Reason: Returned 150 stored leads

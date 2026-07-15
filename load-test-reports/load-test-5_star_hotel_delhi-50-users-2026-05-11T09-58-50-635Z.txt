@@ -1,0 +1,58 @@
+Simple Load Test Report
+=======================
+Successful users: 50
+Unsuccessful users: 0
+Total time: 3.0s
+
+Users
+-----
+User 1: SUCCESSFUL | Time: 2.6s | Reason: Returned 65 stored leads
+User 2: SUCCESSFUL | Time: 899ms | Reason: Returned 65 stored leads
+User 3: SUCCESSFUL | Time: 900ms | Reason: Returned 65 stored leads
+User 4: SUCCESSFUL | Time: 899ms | Reason: Returned 65 stored leads
+User 5: SUCCESSFUL | Time: 900ms | Reason: Returned 65 stored leads
+User 6: SUCCESSFUL | Time: 901ms | Reason: Returned 65 stored leads
+User 7: SUCCESSFUL | Time: 919ms | Reason: Returned 65 stored leads
+User 8: SUCCESSFUL | Time: 909ms | Reason: Returned 65 stored leads
+User 9: SUCCESSFUL | Time: 928ms | Reason: Returned 65 stored leads
+User 10: SUCCESSFUL | Time: 944ms | Reason: Returned 65 stored leads
+User 11: SUCCESSFUL | Time: 933ms | Reason: Returned 65 stored leads
+User 12: SUCCESSFUL | Time: 949ms | Reason: Returned 65 stored leads
+User 13: SUCCESSFUL | Time: 957ms | Reason: Returned 65 stored leads
+User 14: SUCCESSFUL | Time: 974ms | Reason: Returned 65 stored leads
+User 15: SUCCESSFUL | Time: 965ms | Reason: Returned 65 stored leads
+User 16: SUCCESSFUL | Time: 980ms | Reason: Returned 65 stored leads
+User 17: SUCCESSFUL | Time: 988ms | Reason: Returned 65 stored leads
+User 18: SUCCESSFUL | Time: 995ms | Reason: Returned 65 stored leads
+User 19: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 20: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 21: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 22: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 23: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 24: SUCCESSFUL | Time: 1.0s | Reason: Returned 65 stored leads
+User 25: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 26: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 27: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 28: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 29: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 30: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 31: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 32: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 33: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 34: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 35: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 36: SUCCESSFUL | Time: 1.1s | Reason: Returned 65 stored leads
+User 37: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 38: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 39: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 40: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 41: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 42: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 43: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 44: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 45: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 46: SUCCESSFUL | Time: 1.2s | Reason: Returned 65 stored leads
+User 47: SUCCESSFUL | Time: 1.3s | Reason: Returned 65 stored leads
+User 48: SUCCESSFUL | Time: 1.3s | Reason: Returned 65 stored leads
+User 49: SUCCESSFUL | Time: 1.3s | Reason: Returned 65 stored leads
+User 50: SUCCESSFUL | Time: 1.3s | Reason: Returned 65 stored leads

@@ -1,0 +1,297 @@
+{
+  "city": "Rajasthan",
+  "updatedAt": "2026-06-22T13:28:02.804Z",
+  "count": 29,
+  "areas": [
+    {
+      "key": "pincode:301001",
+      "pinCode": "301001",
+      "areaName": "Akbarpur Alwar Rajasthan Alwar Rajasthan Alwar Alwar Bus Stand Alwar Rajasthan Alwar Bus Stand Aryanagar Alwar Alwar Rajasthan Aryanagar Alwar Bagarrajput Alwar Rajasthan Bagarrajput Bamboli Alwar Rajasthan Bamboli Bhoggore Alwar Rajasthan Bhoggore Burja Alwar Rajasthan Burja Delhi Gate Alwar Alwar Rajasthan Delhi Gate Alwar Diwakari Alwar Rajasthan Diwakari Ghat Alwar Rajasthan Ghat H.B.Colony Alwar Alwar Rajasthan H.B.Colony Alwar Itarana Alwar Alwar Rajasthan Itarana Alwar Khuteta Kalan Alwar Rajasthan Khuteta Kalan Machari Alwar Rajasthan Machari Madhogarh Alwar Rajasthan Madhogarh Mahuakhurd Alwar Rajasthan Mahuakhurd Malakhera Gate Alwar Alwar Rajasthan Malakhera Gate Alwar Nangli Megha Alwar Rajasthan Nangli Megha Railway Station Alwar Alwar Rajasthan Railway Station Alwar Raisis Alwar Rajasthan Raisis Ranjeet Nager Alwar Rajasthan Ranjeet Nager Sectt. Alwar Alwar Rajasthan Sectt. Alwar Shivajee Park Alwar Alwar Rajasthan Shivajee Park Alwar Siliserh Alwar Rajasthan Siliserh Toolera Alwar Rajasthan Toolera Tripoliya Alwar Alwar Rajasthan Tripoliya Alwar Umren Alwar Rajasthan Umren",
+      "officeName": "Akbarpur",
+      "branchType": "Branch Office directly a/w Head Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301002",
+      "pinCode": "301002",
+      "areaName": "MOTIDOONGRI Alwar Rajasthan",
+      "officeName": "MOTIDOONGRI",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301018",
+      "pinCode": "301018",
+      "areaName": "Khazuri Bass Alwar Rajasthan Sheetal Alwar Rajasthan Sheetal Silarpur Alwar Rajasthan Silarpur",
+      "officeName": "Khazuri Bass",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301019",
+      "pinCode": "301019",
+      "areaName": "Bhiwari Ind. Area. Alwar Alwar Rajasthan R.H.B. Bhiwari Alwar Rajasthan R.H.B. Bhiwari Shahdod Alwar Rajasthan Shahdod",
+      "officeName": "Bhiwari Ind. Area. Alwar",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301020",
+      "pinCode": "301020",
+      "areaName": "Barrod Alwar Rajasthan Dooghera Alwar Rajasthan Dooghera Karoda Alwar Rajasthan Karoda Kolila Alwar Rajasthan Kolila",
+      "officeName": "Barrod",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301021",
+      "pinCode": "301021",
+      "areaName": "Barodameo Alwar Rajasthan Beda Alwar Rajasthan Beda Buntoli Alwar Rajasthan Buntoli Butiyana Alwar Rajasthan Butiyana Deenar Alwar Rajasthan Deenar Gandura Alwar Rajasthan Gandura Itera Alwar Rajasthan Itera Molia Alwar Rajasthan Molia Nibhera Alwar Rajasthan Nibhera Nizamnagar Alwar Rajasthan Nizamnagar Sadhka Alwar Rajasthan Sadhka",
+      "officeName": "Barodameo",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301022",
+      "pinCode": "301022",
+      "areaName": "Bhandrol Alwar Rajasthan Bhangroli Alwar Rajasthan Bhangroli Dera Bamanwas Alwar Rajasthan Dera Bamanwas Duhar Chogan Alwar Rajasthan Duhar Chogan Dwarapur Alwar Rajasthan Dwarapur Garh Basai Alwar Rajasthan Garh Basai Gudhachurani Alwar Rajasthan Gudhachurani Kishori Alwar Rajasthan Kishori Malutana Alwar Rajasthan Malutana Saleta Alwar Rajasthan Saleta Sariska Palace Alwar Rajasthan Sariska Palace Seelibaori Alwar Rajasthan Seelibaori Suratgarh Alwar Rajasthan Suratgarh Thanagazi Alwar Rajasthan Thanagazi",
+      "officeName": "Bhandrol",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301023",
+      "pinCode": "301023",
+      "areaName": "Chandoli Alwar Rajasthan Jatiyana Alwar Rajasthan Jatiyana Parisal Alwar Rajasthan Parisal Rata Khurd Alwar Rajasthan Rata Khurd Shahpur Alwar Rajasthan Shahpur Vijai Mandir Alwar Rajasthan Vijai Mandir Vijay Mandir Alwar Rajasthan Vijay Mandir",
+      "officeName": "Chandoli",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301024",
+      "pinCode": "301024",
+      "areaName": "Ajabpura Alwar Rajasthan Bamanwas Kankar Alwar Rajasthan Bamanwas Kankar Basaijogian Alwar Rajasthan Basaijogian Bilali Alwar Rajasthan Bilali Chatarpura Alwar Rajasthan Chatarpura Garhi Alwar Rajasthan Garhi Gyanpura Alwar Rajasthan Gyanpura KARANA Alwar Rajasthan KARANA kherkheri Kalan Alwar Rajasthan kherkheri Kalan Kolahera Alwar Rajasthan Kolahera Mundawar Alwar Rajasthan Mundawar Narainpur (Alwar) Alwar Rajasthan Narainpur (Alwar) Nayabas Alwar Rajasthan Nayabas Neemuchana Alwar Rajasthan Neemuchana Vijayapura Alwar Rajasthan Vijayapura",
+      "officeName": "Ajabpura",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301025",
+      "pinCode": "301025",
+      "areaName": "Beejwa Alwar Rajasthan Cheerwa Alwar Rajasthan Cheerwa Dhanwari Alwar Rajasthan Dhanwari Mubarikpur Alwar Rajasthan Mubarikpur Neekuch Alwar Rajasthan Neekuch Nogaon Alwar Rajasthan Nogaon Pata Alwar Rajasthan Pata Raghunathgarh Alwar Rajasthan Raghunathgarh Rasgaon Alwar Rajasthan Rasgaon",
+      "officeName": "Beejwa",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301026",
+      "pinCode": "301026",
+      "areaName": "Alaora Alwar Rajasthan Chomu Alwar Rajasthan Chomu Indpura Alwar Rajasthan Indpura KHERI Alwar Rajasthan KHERI khilora Alwar Rajasthan khilora Kkoh Alwar Rajasthan Kkoh Malpur Alwar Rajasthan Malpur Milakpur Alwar Rajasthan Milakpur Naswari Alwar Rajasthan Naswari Peproli Alwar Rajasthan Peproli Ramgarh (Alwar) Alwar Rajasthan Ramgarh (Alwar) Sainthli Alwar Rajasthan Sainthli Sirmor Alwar Rajasthan Sirmor",
+      "officeName": "Alaora",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301027",
+      "pinCode": "301027",
+      "areaName": "Agar Alwar Rajasthan Ajabgarh Alwar Rajasthan Ajabgarh Jhiri Alwar Rajasthan Jhiri Lalpura Alwar Rajasthan Lalpura Nangalbani Alwar Rajasthan Nangalbani Padakchapli Alwar Rajasthan Padakchapli Piplai Alwar Rajasthan Piplai Pratap Garh (Alwar) Alwar Rajasthan Pratap Garh (Alwar) Ramjika Guwada Alwar Rajasthan Ramjika Guwada Samra Alwar Rajasthan Samra",
+      "officeName": "Agar",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301028",
+      "pinCode": "301028",
+      "areaName": "Bahadurpur Alwar Rajasthan Bhajera Alwar Rajasthan Bhajera Chikani Alwar Rajasthan Chikani Chorotipahar Alwar Rajasthan Chorotipahar Kakrali Meo Alwar Rajasthan Kakrali Meo Karoli Alwar Rajasthan Karoli Kherajahar Alwar Rajasthan Kherajahar Kithoor Alwar Rajasthan Kithoor Raibka Alwar Rajasthan Raibka Shahdoli Alwar Rajasthan Shahdoli Untwal Alwar Rajasthan Untwal",
+      "officeName": "Bahadurpur",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301030",
+      "pinCode": "301030",
+      "areaName": "Bahala Alwar Rajasthan Bhageet Alwar Rajasthan Bhageet Desula Alwar Rajasthan Desula Jatpur Alwar Rajasthan Jatpur Khanpur Jat Alwar Rajasthan Khanpur Jat Kherli Syed Alwar Rajasthan Kherli Syed Matasya Ind. Area Alwar Rajasthan Matasya Ind. Area Salpur Alwar Rajasthan Salpur",
+      "officeName": "Bahala",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301035",
+      "pinCode": "301035",
+      "areaName": "Adoli Alwar Rajasthan Bhanokhar Alwar Rajasthan Bhanokhar Bhanwar Alwar Rajasthan Bhanwar Jatwara Alwar Rajasthan Jatwara Kheda Kalyanpur Alwar Rajasthan Kheda Kalyanpur Khoh Alwar Rajasthan Khoh Khonkhar Alwar Rajasthan Khonkhar New Jahadu Alwar Rajasthan New Jahadu Ronijathan Alwar Rajasthan Ronijathan Sahari Alwar Rajasthan Sahari Salwari Alwar Rajasthan Salwari",
+      "officeName": "Adoli",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301401",
+      "pinCode": "301401",
+      "areaName": "A.G.Dadhiya Alwar Rajasthan Ajerka Alwar Rajasthan Ajerka Basni Alwar Rajasthan Basni Beejwar Chauhan Alwar Rajasthan Beejwar Chauhan Bhanot Alwar Rajasthan Bhanot Gaduwas Alwar Rajasthan Gaduwas Jonal Alwar Rajasthan Jonal Manka Alwar Rajasthan Manka Saraikalan Alwar Rajasthan Saraikalan Seelgaon Alwar Rajasthan Seelgaon Sihalikalan Alwar Rajasthan Sihalikalan",
+      "officeName": "A.G.Dadhiya",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301402",
+      "pinCode": "301402",
+      "areaName": "Bansur Alwar Rajasthan Bhupsera Alwar Rajasthan Bhupsera Buteri Alwar Rajasthan Buteri Choola Alwar Rajasthan Choola Fetehpur Alwar Rajasthan Fetehpur Girudi Alwar Rajasthan Girudi Gunta Alwar Rajasthan Gunta Hamirpur Alwar Rajasthan Hamirpur Hazipur Alwar Rajasthan Hazipur Holawas Alwar Rajasthan Holawas Khera Alwar Rajasthan Khera Khori Alwar Rajasthan Khori Lakkakanagal Alwar Rajasthan Lakkakanagal Lekri Alwar Rajasthan Lekri Mahanpur Alwar Rajasthan Mahanpur Ratanpura Alwar Rajasthan Ratanpura Santhalpur Alwar Rajasthan Santhalpur Shyampura Alwar Rajasthan Shyampura",
+      "officeName": "Bansur",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301403",
+      "pinCode": "301403",
+      "areaName": "Harsauli Alwar Rajasthan Jatiyana Alwar Rajasthan Jatiyana Khanpur Ahir Alwar Rajasthan Khanpur Ahir Mirjapur Alwar Rajasthan Mirjapur Patalia Alwar Rajasthan Patalia",
+      "officeName": "Harsauli",
+      "branchType": "Sub Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301404",
+      "pinCode": "301404",
+      "areaName": "Bahroj Alwar Rajasthan Basai Kalan Alwar Rajasthan Basai Kalan Ghatla Alwar Rajasthan Ghatla Ismailpur Alwar Rajasthan Ismailpur Jindoli Alwar Rajasthan Jindoli Khairthal Alwar Rajasthan Khairthal Mator Alwar Rajasthan Mator Noor Nagar Alwar Rajasthan Noor Nagar Pahel Alwar Rajasthan Pahel Patan Mewan Alwar Rajasthan Patan Mewan Ranoth Alwar Rajasthan Ranoth Rasgan Alwar Rajasthan Rasgan Sorkha Kalan Alwar Rajasthan Sorkha Kalan Tatarpur Alwar Rajasthan Tatarpur Vallabhgram Alwar Rajasthan Vallabhgram",
+      "officeName": "Bahroj",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301405",
+      "pinCode": "301405",
+      "areaName": "Baghore Alwar Rajasthan Bambora Alwar Rajasthan Bambora Baskripal Nagar Alwar Rajasthan Baskripal Nagar Bhindoosi Alwar Rajasthan Bhindoosi Gahankar Alwar Rajasthan Gahankar Ghasoli Alwar Rajasthan Ghasoli Gothra Alwar Rajasthan Gothra Kalgaon Alwar Rajasthan Kalgaon Khanpur Mewan Alwar Rajasthan Khanpur Mewan Kishan Garh Bass Alwar Rajasthan Kishan Garh Bass Langerwas Alwar Rajasthan Langerwas Mahond Alwar Rajasthan Mahond Mancha Alwar Rajasthan Mancha Mandha Alwar Rajasthan Mandha Moosakhera Alwar Rajasthan Moosakhera Mothuka Alwar Rajasthan Mothuka Tarwala Alwar Rajasthan Tarwala Tehnoli Alwar Rajasthan Tehnoli Thons Alwar Rajasthan Thons Veersingh Pur Alwar Rajasthan Veersingh Pur",
+      "officeName": "Baghore",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301406",
+      "pinCode": "301406",
+      "areaName": "Balata Alwar Rajasthan Barkhera Alwar Rajasthan Barkhera Beejwar Alwar Rajasthan Beejwar Dhakpuri Alwar Rajasthan Dhakpuri Haldeena Alwar Rajasthan Haldeena Jamalpur Alwar Rajasthan Jamalpur Kalsara Alwar Rajasthan Kalsara Kerwawal Alwar Rajasthan Kerwawal Khareda Alwar Rajasthan Khareda Leeli Alwar Rajasthan Leeli Malakhera Alwar Rajasthan Malakhera Nithari Alwar Rajasthan Nithari Pala Alwar Rajasthan Pala Prithvipura Alwar Rajasthan Prithvipura",
+      "officeName": "Balata",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301407",
+      "pinCode": "301407",
+      "areaName": "Balluwas Alwar Rajasthan Basmenpur Alwar Rajasthan Basmenpur Chandpur Alwar Rajasthan Chandpur Gopipura Alwar Rajasthan Gopipura Mandawar (Alwar) Alwar Rajasthan Mandawar (Alwar) Sheopur Alwar Rajasthan Sheopur",
+      "officeName": "Balluwas",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301408",
+      "pinCode": "301408",
+      "areaName": "Ballupura Alwar Rajasthan Barer Alwar Rajasthan Barer Binjari Alwar Rajasthan Binjari Dhamred Alwar Rajasthan Dhamred Doroli Alwar Rajasthan Doroli Dubbi Alwar Rajasthan Dubbi Karoth Alwar Rajasthan Karoth Machari Alwar Rajasthan Machari Machari Chowk,rajgarh Alwar Rajasthan Machari Chowk,rajgarh Moonpur Alwar Rajasthan Moonpur Pada Alwar Rajasthan Pada Rajgarh (Alwar) Alwar Rajasthan Rajgarh (Alwar) Rajgarh R.S. Alwar Rajasthan Rajgarh R.S. Srichandpura Alwar Rajasthan Srichandpura Surer Alwar Rajasthan Surer Thana Alwar Rajasthan Thana Vabeli Alwar Rajasthan Vabeli",
+      "officeName": "Ballupura",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301409",
+      "pinCode": "301409",
+      "areaName": "Bhajera Alwar Rajasthan Bhuda Alwar Rajasthan Bhuda Bulari Alwar Rajasthan Bulari Dera Alwar Rajasthan Dera Intoli Alwar Rajasthan Intoli Jamdoli Alwar Rajasthan Jamdoli Karanpura Alwar Rajasthan Karanpura Keelpurkhera Alwar Rajasthan Keelpurkhera Mundia Alwar Rajasthan Mundia Parbeni Alwar Rajasthan Parbeni Pragpura Alwar Rajasthan Pragpura Reni Alwar Rajasthan Reni Saloli Alwar Rajasthan Saloli Tehtra Alwar Rajasthan Tehtra",
+      "officeName": "Bhajera",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301410",
+      "pinCode": "301410",
+      "areaName": "Baldeogarh Alwar Rajasthan Dariba Project Alwar Rajasthan Dariba Project Ghewar Alwar Rajasthan Ghewar Golakabas Alwar Rajasthan Golakabas Gordhanpura Alwar Rajasthan Gordhanpura Khoh Alwar Rajasthan Khoh Syaluta Alwar Rajasthan Syaluta Talab Alwar Rajasthan Talab Tehla Alwar Rajasthan Tehla Tilwar Alwar Rajasthan Tilwar",
+      "officeName": "Baldeogarh",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301411",
+      "pinCode": "301411",
+      "areaName": "Baghora Alwar Rajasthan Bandra Alwar Rajasthan Bandra Bichhala Alwar Rajasthan Bichhala Bilaspur Alwar Rajasthan Bilaspur Birampur Alwar Rajasthan Birampur Gotoli Alwar Rajasthan Gotoli Hameerka Alwar Rajasthan Hameerka Hingwahera Alwar Rajasthan Hingwahera Isroda Alwar Rajasthan Isroda Jeroli Alwar Rajasthan Jeroli Mundana Alwar Rajasthan Mundana Palpur Alwar Rajasthan Palpur Phullawas Alwar Rajasthan Phullawas Rabhana Alwar Rajasthan Rabhana Sarheta Alwar Rajasthan Sarheta Shahbad Alwar Rajasthan Shahbad Titarka Alwar Rajasthan Titarka Tizara Alwar Rajasthan Tizara",
+      "officeName": "Baghora",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301412",
+      "pinCode": "301412",
+      "areaName": "Alanpur Alwar Rajasthan Babari Alwar Rajasthan Babari Babaria Alwar Rajasthan Babaria Bamanwas Alwar Rajasthan Bamanwas Bhagukawas Alwar Rajasthan Bhagukawas Harsora Alwar Rajasthan Harsora Shamda Alwar Rajasthan Shamda",
+      "officeName": "Alanpur",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301413",
+      "pinCode": "301413",
+      "areaName": "Barkokhurd Alwar Rajasthan Bhikhaheri Alwar Rajasthan Bhikhaheri Garhi Sawai Ram Alwar Rajasthan Garhi Sawai Ram Gothra Alwar Rajasthan Gothra Jatpur Alwar Rajasthan Jatpur Jhalatala Alwar Rajasthan Jhalatala Kanethi Alwar Rajasthan Kanethi Kheramangal Singh Alwar Rajasthan Kheramangal Singh Pinan Alwar Rajasthan Pinan Sehra Alwar Rajasthan Sehra Todanagar Alwar Rajasthan Todanagar",
+      "officeName": "Barkokhurd",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    },
+    {
+      "key": "pincode:301414",
+      "pinCode": "301414",
+      "areaName": "Bahali Alwar Rajasthan Beleta Alwar Rajasthan Beleta Bhandodi Alwar Rajasthan Bhandodi Chandupura Alwar Rajasthan Chandupura Dhigawara Alwar Rajasthan Dhigawara Nawalpura Alwar Rajasthan Nawalpura Palwa Alwar Rajasthan Palwa Patan Alwar Rajasthan Patan Poonkher Alwar Rajasthan Poonkher",
+      "officeName": "Bahali",
+      "branchType": "Branch Post Office",
+      "district": "Alwar",
+      "state": "Rajasthan",
+      "location": null
+    }
+  ]
+}

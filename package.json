@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "start": "node scraper.js",
+    "check": "node --check scraper.js && node --check database.js && node --check public/app.js",
+    "load": "node load-test.js",
+    "load-test": "node load-test.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.42.0",
+    "readline-sync": "^1.4.10",
+    "xlsx": "^0.18.5"
+  }
+}

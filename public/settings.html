@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Settings | Lead Scraper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand-lockup" href="/dashboard">
+                <span class="brand-mark small">LS</span>
+                <span>Lead Scraper</span>
+            </a>
+            <nav class="nav-list">
+                <a class="nav-link" href="/dashboard">Dashboard</a>
+                <a class="nav-link" href="/leads">Leads</a>
+                <a class="nav-link" href="/profile">Profile</a>
+                <a class="nav-link active" href="/settings">Settings</a>
+                <a class="nav-link" href="/saved-leads">Saved Leads</a>
+            </nav>
+            <button class="ghost-button logout-button" type="button" data-logout>Logout</button>
+        </aside>
+
+        <main class="workspace">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Settings</p>
+                    <h1>Control center</h1>
+                </div>
+                <div class="user-chip">
+                    <span id="userInitials">LS</span>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="userEmail">user@example.com</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="settings-grid">
+                <form id="exportSettingsForm" class="panel settings-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Export settings</h2>
+                            <p class="subtext compact">Choose the default download format and fields to include.</p>
+                        </div>
+                    </div>
+                    <label>
+                        Default format
+                        <select name="defaultFormat">
+                            <option value="xlsx">Excel</option>
+                            <option value="csv">CSV</option>
+                            <option value="docx">DOC</option>
+                            <option value="pdf">PDF</option>
+                        </select>
+                    </label>
+                    <div class="checkbox-grid" aria-label="Fields to export">
+                        <label><input type="checkbox" name="fields" value="Phone"> Phone no</label>
+                        <label><input type="checkbox" name="fields" value="Address"> Address</label>
+                        <label><input type="checkbox" name="fields" value="Website"> Website</label>
+                        <label><input type="checkbox" name="fields" value="Email"> Email</label>
+                    </div>
+                    <button type="submit">Save export settings</button>
+                </form>
+
+                <form id="notificationSettingsForm" class="panel settings-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Notification</h2>
+                            <p class="subtext compact">Control browser-side alerts for scraper status.</p>
+                        </div>
+                    </div>
+                    <div class="checkbox-grid single-column">
+                        <label><input type="checkbox" name="scrapeComplete"> Notify when scraping is complete</label>
+                        <label><input type="checkbox" name="errorAlert"> Error alert</label>
+                    </div>
+                    <button type="submit">Save notification settings</button>
+                </form>
+
+                <form id="appearanceSettingsForm" class="panel settings-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Appearance</h2>
+                            <p class="subtext compact">Switch between light and dark mode.</p>
+                        </div>
+                    </div>
+                    <div class="segmented-control">
+                        <label><input type="radio" name="theme" value="light"> Light</label>
+                        <label><input type="radio" name="theme" value="dark"> Dark</label>
+                    </div>
+                    <button type="submit">Save appearance</button>
+                </form>
+
+                <section class="panel settings-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Data management</h2>
+                            <p class="subtext compact">Download a backup of lead database records.</p>
+                        </div>
+                    </div>
+                    <div class="settings-actions">
+                        <a class="button secondary-button" href="/api/database-backup">Backup data</a>
+                    </div>
+                </section>
+
+                <form id="securitySettingsForm" class="panel settings-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Security</h2>
+                            <p class="subtext compact">Change your local password or clear all active sessions.</p>
+                        </div>
+                    </div>
+                    <label>
+                        New password
+                        <input name="password" type="password" placeholder="Create a new password" autocomplete="new-password">
+                    </label>
+                    <div class="settings-actions inline-actions">
+                        <button type="submit">Change password</button>
+                        <button class="secondary-button" type="button" data-logout-all>Logout from all device</button>
+                    </div>
+                </form>
+            </section>
+
+            <p id="settingsMessage" class="success-message" role="status"></p>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leads | Lead Scraper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand-lockup" href="/dashboard">
+                <span class="brand-mark small">LS</span>
+                <span>Lead Scraper</span>
+            </a>
+            <nav class="nav-list">
+                <a class="nav-link" href="/dashboard">Dashboard</a>
+                <a class="nav-link active" href="/leads">Leads</a>
+                <a class="nav-link" href="/profile">Profile</a>
+                <a class="nav-link" href="/settings">Settings</a>
+                <a class="nav-link" href="/saved-leads">Saved Leads</a>
+            </nav>
+            <button class="ghost-button logout-button" type="button" data-logout>Logout</button>
+        </aside>
+
+        <main class="workspace">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Lead page</p>
+                    <h1 id="searchTitle">Find leads</h1>
+                </div>
+                <div class="user-chip">
+                    <span id="userInitials">LS</span>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="userEmail">user@example.com</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="panel search-block">
+                <div class="section-head">
+                    <div>
+                        <h2>Lead search form</h2>
+                        <p class="subtext compact">Run a Google Maps lead search and save leads to the database.</p>
+                    </div>
+                </div>
+                <form action="/leads" method="get" class="inline-search">
+                    <label>
+                        Business type
+                        <input id="businessInput" name="business" placeholder="gym, saloon, eye clinic" required autocomplete="off">
+                    </label>
+                    <label>
+                        City
+                        <input id="cityInput" name="city" placeholder="Jaipur, Noida, Mumbai" required autocomplete="off">
+                    </label>
+                    <input type="hidden" name="mode" value="max">
+                    <input type="hidden" name="areaRadiusKm" value="2.5">
+                    <input type="hidden" name="areaCoverageRadiusKm" value="150">
+                    <input type="hidden" name="areaCoverageStepKm" value="1">
+                    <input type="hidden" name="areaCoverageCount" value="0">
+                    <input type="hidden" name="completePinCodeCoverage" value="true">
+                    <input type="hidden" name="maxSearchTargets" value="0">
+                    <input type="hidden" name="areaAliasCount" value="4">
+                    <input type="hidden" name="usePinCodeCoverage" value="true">
+                    <input type="hidden" name="pinCodeOnly" value="true">
+                    <input type="hidden" name="maxPinCodes" value="0">
+                    <input type="hidden" name="pinCodeAliasCount" value="5">
+                    <input type="hidden" name="headless" value="true">
+                    <input type="hidden" name="searchConcurrency" value="6">
+                    <input type="hidden" name="detailConcurrency" value="16">
+                    <input type="hidden" name="searchDelayMs" value="150">
+                    <input type="hidden" name="detailDelayMs" value="0">
+                    <input type="hidden" name="feedTimeoutMs" value="15000">
+                    <input type="hidden" name="navigationTimeoutMs" value="30000">
+                    <input type="hidden" name="detailNavigationTimeoutMs" value="7000">
+                    <input type="hidden" name="maxScrollRounds" value="32">
+                    <input type="hidden" name="scrollStableRounds" value="6">
+                    <input type="hidden" name="detailOpenAttemptsPerTry" value="1">
+                    <input type="hidden" name="failedLinkRetries" value="0">
+                    <input type="hidden" name="failedLinkRetryDelayMs" value="0">
+                    <input type="hidden" name="fetchWebsiteEmails" value="false">
+                    <input type="hidden" name="maxLinks" value="0">
+                    <button type="submit">Scrape leads</button>
+                </form>
+            </section>
+
+            <section class="lead-summary-grid" aria-label="Current lead result">
+                <article class="metric-card">
+                    <span>Leads found</span>
+                    <strong id="leadCount">0</strong>
+                    <small id="leadCountNote">No search running</small>
+                </article>
+                <article class="metric-card">
+                    <span>Map listings checked</span>
+                    <strong id="listingCount">0</strong>
+                    <small>Source listings</small>
+                </article>
+                <article class="metric-card">
+                    <span>Saved export</span>
+                    <strong id="exportName">None</strong>
+                    <small>Database exports are generated on download</small>
+                </article>
+                <article class="metric-card">
+                    <span>Time taken</span>
+                    <strong id="timeTaken">0s</strong>
+                    <small id="timeTakenNote">Measured after completion</small>
+                </article>
+            </section>
+
+            <div id="status" class="panel status idle">
+                <strong>Ready</strong>
+                Submit the form above to start scraping leads.
+            </div>
+
+            <section id="results" class="results-area" aria-live="polite"></section>
+        </main>
+    </div>
+</body>
+</html>

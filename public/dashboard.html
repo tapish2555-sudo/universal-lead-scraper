@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | Lead Scraper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <script src="dashboard.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand-lockup" href="/dashboard">
+                <span class="brand-mark small">LS</span>
+                <span>Lead Scraper</span>
+            </a>
+            <nav class="nav-list">
+                <a class="nav-link active" href="/dashboard">Dashboard</a>
+                <a class="nav-link" href="/leads">Leads</a>
+                <a class="nav-link" href="/profile">Profile</a>
+                <a class="nav-link" href="/settings">Settings</a>
+                <a class="nav-link" href="/saved-leads">Saved Leads</a>
+            </nav>
+            <button class="ghost-button logout-button" type="button" data-logout>Logout</button>
+        </aside>
+
+        <main class="workspace">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Dashboard</p>
+                    <h1>Lead overview</h1>
+                </div>
+                <div class="user-chip">
+                    <span id="userInitials">LS</span>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="userEmail">user@example.com</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="metric-grid" aria-label="Lead metrics">
+                <article class="metric-card">
+                    <span>Total leads found</span>
+                    <strong id="totalLeads">0</strong>
+                    <small>Stored in the database</small>
+                </article>
+                <article class="metric-card">
+                    <span>Excel files</span>
+                    <strong id="excelFiles">0</strong>
+                    <small>Saved in this project</small>
+                </article>
+                <article class="metric-card">
+                    <span>Cities searched</span>
+                    <strong id="citiesSearched">0</strong>
+                    <small>Unique locations</small>
+                </article>
+                <article class="metric-card">
+                    <span>Recent searches</span>
+                    <strong id="recentSearches">0</strong>
+                    <small>Stored on this computer</small>
+                </article>
+            </section>
+
+            <section class="panel analytics-panel">
+                <div class="section-head">
+                    <div>
+                        <h2>Analytical report</h2>
+                        <p class="subtext compact">Quick performance summary from saved searches and lead database records.</p>
+                    </div>
+                    <a class="text-link" href="/download?format=pdf">Download report data</a>
+                </div>
+                <div id="analyticsReport" class="analytics-grid">
+                    <div class="empty slim">Loading analytics...</div>
+                </div>
+            </section>
+
+            <section class="content-grid dashboard-main-grid">
+                <div class="panel files-block">
+                    <div class="section-head">
+                        <div>
+                            <h2>All saved leads</h2>
+                            <p class="subtext compact">Open the saved leads page to view and download older saved files.</p>
+                        </div>
+                    </div>
+                    <a class="button" href="/saved-leads">Open saved leads</a>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="section-head">
+                    <div>
+                        <h2>Recent lead activity</h2>
+                        <p class="subtext compact">Only the 5 most recent scraped lead searches are shown here.</p>
+                    </div>
+                    <a class="text-link" href="/leads">Open leads</a>
+                </div>
+                <div id="historyTable" class="activity-list"></div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

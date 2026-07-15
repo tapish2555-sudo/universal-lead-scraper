@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile | Lead Scraper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand-lockup" href="/dashboard">
+                <span class="brand-mark small">LS</span>
+                <span>Lead Scraper</span>
+            </a>
+            <nav class="nav-list">
+                <a class="nav-link" href="/dashboard">Dashboard</a>
+                <a class="nav-link" href="/leads">Leads</a>
+                <a class="nav-link active" href="/profile">Profile</a>
+                <a class="nav-link" href="/settings">Settings</a>
+                <a class="nav-link" href="/saved-leads">Saved Leads</a>
+            </nav>
+            <button class="ghost-button logout-button" type="button" data-logout>Logout</button>
+        </aside>
+
+        <main class="workspace">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Profile</p>
+                    <h1>Account details</h1>
+                </div>
+                <div class="user-chip">
+                    <span id="userInitials">LS</span>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="userEmail">user@example.com</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="profile-grid">
+                <aside class="panel profile-card">
+                    <div class="avatar-large" id="profileInitials">LS</div>
+                    <h2 id="profileName">User</h2>
+                    <p id="profileEmail" class="subtext compact">user@example.com</p>
+                    <div class="profile-stat">
+                        <span>Saved searches</span>
+                        <strong id="profileSearchCount">0</strong>
+                    </div>
+                </aside>
+
+                <section class="panel profile-form-panel">
+                    <div class="section-head">
+                        <div>
+                            <h2>Edit profile</h2>
+                            <p class="subtext compact">These details stay in this browser and appear across the dashboard.</p>
+                        </div>
+                    </div>
+                    <form id="profileForm" class="profile-form">
+                        <label>
+                            Full name
+                            <input name="name" required autocomplete="name">
+                        </label>
+                        <label>
+                            Email
+                            <input name="email" type="email" required autocomplete="email">
+                        </label>
+                        <label>
+                            Company
+                            <input name="company" autocomplete="organization">
+                        </label>
+                        <label>
+                            Role
+                            <input name="role" placeholder="Sales manager" autocomplete="organization-title">
+                        </label>
+                        <label>
+                            Phone
+                            <input name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+                        </label>
+                        <button type="submit">Save profile</button>
+                    </form>
+                    <p id="profileMessage" class="success-message" role="status"></p>
+                </section>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

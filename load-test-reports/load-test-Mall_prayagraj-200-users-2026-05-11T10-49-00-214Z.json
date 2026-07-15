@@ -1,0 +1,1020 @@
+{
+  "config": {
+    "users": 200,
+    "business": "Mall",
+    "city": "prayagraj",
+    "baseUrl": "http://localhost:3000",
+    "timeoutMs": 1800000,
+    "staggerMs": 0
+  },
+  "summary": {
+    "successfulUsers": 200,
+    "unsuccessfulUsers": 0,
+    "averageScrapeTimeMs": 2224,
+    "averageScrapeTime": "2.2s",
+    "totalScrapeTimeMs": 4800,
+    "totalScrapeTime": "4.8s"
+  },
+  "users": [
+    {
+      "userId": 1,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 2,
+      "status": "successful",
+      "durationLabel": "603ms"
+    },
+    {
+      "userId": 3,
+      "status": "successful",
+      "durationLabel": "613ms"
+    },
+    {
+      "userId": 4,
+      "status": "successful",
+      "durationLabel": "661ms"
+    },
+    {
+      "userId": 5,
+      "status": "successful",
+      "durationLabel": "627ms"
+    },
+    {
+      "userId": 6,
+      "status": "successful",
+      "durationLabel": "685ms"
+    },
+    {
+      "userId": 7,
+      "status": "successful",
+      "durationLabel": "715ms"
+    },
+    {
+      "userId": 8,
+      "status": "successful",
+      "durationLabel": "700ms"
+    },
+    {
+      "userId": 9,
+      "status": "successful",
+      "durationLabel": "730ms"
+    },
+    {
+      "userId": 10,
+      "status": "successful",
+      "durationLabel": "747ms"
+    },
+    {
+      "userId": 11,
+      "status": "successful",
+      "durationLabel": "762ms"
+    },
+    {
+      "userId": 12,
+      "status": "successful",
+      "durationLabel": "780ms"
+    },
+    {
+      "userId": 13,
+      "status": "successful",
+      "durationLabel": "816ms"
+    },
+    {
+      "userId": 14,
+      "status": "successful",
+      "durationLabel": "797ms"
+    },
+    {
+      "userId": 15,
+      "status": "successful",
+      "durationLabel": "831ms"
+    },
+    {
+      "userId": 16,
+      "status": "successful",
+      "durationLabel": "849ms"
+    },
+    {
+      "userId": 17,
+      "status": "successful",
+      "durationLabel": "893ms"
+    },
+    {
+      "userId": 18,
+      "status": "successful",
+      "durationLabel": "870ms"
+    },
+    {
+      "userId": 19,
+      "status": "successful",
+      "durationLabel": "912ms"
+    },
+    {
+      "userId": 20,
+      "status": "successful",
+      "durationLabel": "970ms"
+    },
+    {
+      "userId": 21,
+      "status": "successful",
+      "durationLabel": "937ms"
+    },
+    {
+      "userId": 22,
+      "status": "successful",
+      "durationLabel": "987ms"
+    },
+    {
+      "userId": 23,
+      "status": "successful",
+      "durationLabel": "1.0s"
+    },
+    {
+      "userId": 24,
+      "status": "successful",
+      "durationLabel": "1.0s"
+    },
+    {
+      "userId": 25,
+      "status": "successful",
+      "durationLabel": "1.0s"
+    },
+    {
+      "userId": 26,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 27,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 28,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 29,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 30,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 31,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 32,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 33,
+      "status": "successful",
+      "durationLabel": "1.1s"
+    },
+    {
+      "userId": 34,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 35,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 36,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 37,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 38,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 39,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 40,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 41,
+      "status": "successful",
+      "durationLabel": "1.2s"
+    },
+    {
+      "userId": 42,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 43,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 44,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 45,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 46,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 47,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 48,
+      "status": "successful",
+      "durationLabel": "1.3s"
+    },
+    {
+      "userId": 49,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 50,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 51,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 52,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 53,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 54,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 55,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 56,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 57,
+      "status": "successful",
+      "durationLabel": "1.4s"
+    },
+    {
+      "userId": 58,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 59,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 60,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 61,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 62,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 63,
+      "status": "successful",
+      "durationLabel": "1.5s"
+    },
+    {
+      "userId": 64,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 65,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 66,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 67,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 68,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 69,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 70,
+      "status": "successful",
+      "durationLabel": "1.6s"
+    },
+    {
+      "userId": 71,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 72,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 73,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 74,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 75,
+      "status": "successful",
+      "durationLabel": "1.7s"
+    },
+    {
+      "userId": 76,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 77,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 78,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 79,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 80,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 81,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 82,
+      "status": "successful",
+      "durationLabel": "1.8s"
+    },
+    {
+      "userId": 83,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 84,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 85,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 86,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 87,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 88,
+      "status": "successful",
+      "durationLabel": "1.9s"
+    },
+    {
+      "userId": 89,
+      "status": "successful",
+      "durationLabel": "2.0s"
+    },
+    {
+      "userId": 90,
+      "status": "successful",
+      "durationLabel": "2.0s"
+    },
+    {
+      "userId": 91,
+      "status": "successful",
+      "durationLabel": "2.0s"
+    },
+    {
+      "userId": 92,
+      "status": "successful",
+      "durationLabel": "2.0s"
+    },
+    {
+      "userId": 93,
+      "status": "successful",
+      "durationLabel": "2.1s"
+    },
+    {
+      "userId": 94,
+      "status": "successful",
+      "durationLabel": "2.1s"
+    },
+    {
+      "userId": 95,
+      "status": "successful",
+      "durationLabel": "2.1s"
+    },
+    {
+      "userId": 96,
+      "status": "successful",
+      "durationLabel": "2.2s"
+    },
+    {
+      "userId": 97,
+      "status": "successful",
+      "durationLabel": "2.1s"
+    },
+    {
+      "userId": 98,
+      "status": "successful",
+      "durationLabel": "2.2s"
+    },
+    {
+      "userId": 99,
+      "status": "successful",
+      "durationLabel": "2.2s"
+    },
+    {
+      "userId": 100,
+      "status": "successful",
+      "durationLabel": "2.2s"
+    },
+    {
+      "userId": 101,
+      "status": "successful",
+      "durationLabel": "2.3s"
+    },
+    {
+      "userId": 102,
+      "status": "successful",
+      "durationLabel": "2.3s"
+    },
+    {
+      "userId": 103,
+      "status": "successful",
+      "durationLabel": "2.3s"
+    },
+    {
+      "userId": 104,
+      "status": "successful",
+      "durationLabel": "2.3s"
+    },
+    {
+      "userId": 105,
+      "status": "successful",
+      "durationLabel": "2.4s"
+    },
+    {
+      "userId": 106,
+      "status": "successful",
+      "durationLabel": "2.3s"
+    },
+    {
+      "userId": 107,
+      "status": "successful",
+      "durationLabel": "2.4s"
+    },
+    {
+      "userId": 108,
+      "status": "successful",
+      "durationLabel": "2.4s"
+    },
+    {
+      "userId": 109,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 110,
+      "status": "successful",
+      "durationLabel": "2.4s"
+    },
+    {
+      "userId": 111,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 112,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 113,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 114,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 115,
+      "status": "successful",
+      "durationLabel": "2.6s"
+    },
+    {
+      "userId": 116,
+      "status": "successful",
+      "durationLabel": "2.5s"
+    },
+    {
+      "userId": 117,
+      "status": "successful",
+      "durationLabel": "2.6s"
+    },
+    {
+      "userId": 118,
+      "status": "successful",
+      "durationLabel": "2.6s"
+    },
+    {
+      "userId": 119,
+      "status": "successful",
+      "durationLabel": "2.6s"
+    },
+    {
+      "userId": 120,
+      "status": "successful",
+      "durationLabel": "2.6s"
+    },
+    {
+      "userId": 121,
+      "status": "successful",
+      "durationLabel": "2.7s"
+    },
+    {
+      "userId": 122,
+      "status": "successful",
+      "durationLabel": "2.7s"
+    },
+    {
+      "userId": 123,
+      "status": "successful",
+      "durationLabel": "2.7s"
+    },
+    {
+      "userId": 124,
+      "status": "successful",
+      "durationLabel": "2.7s"
+    },
+    {
+      "userId": 125,
+      "status": "successful",
+      "durationLabel": "2.7s"
+    },
+    {
+      "userId": 126,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 127,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 128,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 129,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 130,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 131,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 132,
+      "status": "successful",
+      "durationLabel": "2.8s"
+    },
+    {
+      "userId": 133,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 134,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 135,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 136,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 137,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 138,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 139,
+      "status": "successful",
+      "durationLabel": "2.9s"
+    },
+    {
+      "userId": 140,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 141,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 142,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 143,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 144,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 145,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 146,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 147,
+      "status": "successful",
+      "durationLabel": "3.0s"
+    },
+    {
+      "userId": 148,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 149,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 150,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 151,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 152,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 153,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 154,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 155,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 156,
+      "status": "successful",
+      "durationLabel": "3.1s"
+    },
+    {
+      "userId": 157,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 158,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 159,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 160,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 161,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 162,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 163,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 164,
+      "status": "successful",
+      "durationLabel": "3.2s"
+    },
+    {
+      "userId": 165,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 166,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 167,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 168,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 169,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 170,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 171,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 172,
+      "status": "successful",
+      "durationLabel": "3.3s"
+    },
+    {
+      "userId": 173,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 174,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 175,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 176,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 177,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 178,
+      "status": "successful",
+      "durationLabel": "3.4s"
+    },
+    {
+      "userId": 179,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 180,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 181,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 182,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 183,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 184,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 185,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 186,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 187,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 188,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 189,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 190,
+      "status": "successful",
+      "durationLabel": "3.5s"
+    },
+    {
+      "userId": 191,
+      "status": "successful",
+      "durationLabel": "3.6s"
+    },
+    {
+      "userId": 192,
+      "status": "successful",
+      "durationLabel": "3.6s"
+    },
+    {
+      "userId": 193,
+      "status": "successful",
+      "durationLabel": "3.6s"
+    },
+    {
+      "userId": 194,
+      "status": "successful",
+      "durationLabel": "3.6s"
+    },
+    {
+      "userId": 195,
+      "status": "successful",
+      "durationLabel": "3.6s"
+    },
+    {
+      "userId": 196,
+      "status": "successful",
+      "durationLabel": "3.7s"
+    },
+    {
+      "userId": 197,
+      "status": "successful",
+      "durationLabel": "3.7s"
+    },
+    {
+      "userId": 198,
+      "status": "successful",
+      "durationLabel": "3.7s"
+    },
+    {
+      "userId": 199,
+      "status": "successful",
+      "durationLabel": "3.7s"
+    },
+    {
+      "userId": 200,
+      "status": "successful",
+      "durationLabel": "3.8s"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lead Scraper Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body class="auth-body">
+    <main class="auth-layout">
+        <section class="auth-intro">
+            <div class="brand-mark">LS</div>
+            <p class="eyebrow">Lead Scraper</p>
+            <h1>Manage searches, leads, and your profile from one dashboard.</h1>
+            <p class="subtext">Sign in to run Geoapify lead searches, review how many leads were found, download Excel files, and keep account details in one place.</p>
+            <div class="auth-highlights" aria-label="Interface highlights">
+                <span>Dashboard</span>
+                <span>Lead search</span>
+                <span>Profile</span>
+            </div>
+        </section>
+
+        <section class="auth-panel" aria-label="Account access">
+            <div class="auth-tabs" role="tablist" aria-label="Login and register">
+                <button class="tab-button active" type="button" data-auth-tab="login">Login</button>
+                <button class="tab-button" type="button" data-auth-tab="register">Register</button>
+            </div>
+
+            <form id="loginForm" class="auth-form" data-auth-panel="login">
+                <div>
+                    <h2>Welcome back</h2>
+                    <p class="form-note">Use your registered email, or enter any email to start a local demo session.</p>
+                </div>
+                <label>
+                    Email
+                    <input name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                </label>
+                <label>
+                    Password
+                    <input name="password" type="password" placeholder="Your password" required autocomplete="current-password">
+                </label>
+                <button class="forgot-password-link" type="button" data-show-forgot>Forgot password?</button>
+                <button type="submit">Login</button>
+            </form>
+
+            <form id="forgotPasswordForm" class="auth-form hidden" data-auth-panel="forgot">
+                <div>
+                    <h2>Reset password</h2>
+                    <p class="form-note">Enter your registered email and create a new local password for this computer.</p>
+                </div>
+                <label>
+                    Email
+                    <input name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                </label>
+                <label>
+                    New password
+                    <input name="password" type="password" placeholder="Create a new password" required autocomplete="new-password">
+                </label>
+                <button type="submit">Save new password</button>
+                <button class="forgot-password-link" type="button" data-auth-tab="login">Back to login</button>
+                <p id="forgotPasswordMessage" class="success-message"></p>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden" data-auth-panel="register">
+                <div>
+                    <h2>Create account</h2>
+                    <p class="form-note">Registration is stored locally on this computer for the dashboard interface.</p>
+                </div>
+                <label>
+                    Full name
+                    <input name="name" placeholder="Your name" required autocomplete="name">
+                </label>
+                <label>
+                    Email
+                    <input name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                </label>
+                <label>
+                    Company
+                    <input name="company" placeholder="Your company" autocomplete="organization">
+                </label>
+                <label>
+                    Password
+                    <input name="password" type="password" placeholder="Create a password" required autocomplete="new-password">
+                </label>
+                <button type="submit">Register</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

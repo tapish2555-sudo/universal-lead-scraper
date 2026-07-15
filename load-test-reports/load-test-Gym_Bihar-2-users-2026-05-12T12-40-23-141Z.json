@@ -1,0 +1,44 @@
+{
+  "config": {
+    "users": 2,
+    "concurrency": 99999,
+    "retries": 0,
+    "retryDelayMs": 500,
+    "business": "Gym",
+    "city": "Bihar",
+    "baseUrl": "http://localhost:3000",
+    "timeoutMs": 10000,
+    "staggerMs": 0,
+    "trackDuplicates": false
+  },
+  "summary": {
+    "successfulUsers": 2,
+    "unsuccessfulUsers": 0,
+    "successRatePercent": 100,
+    "retriedUsers": 0,
+    "totalAttempts": 2,
+    "averageScrapeTimeMs": 410,
+    "averageScrapeTime": "410ms",
+    "p95ScrapeTimeMs": 558,
+    "p95ScrapeTime": "558ms",
+    "totalScrapeTimeMs": 558,
+    "totalScrapeTime": "558ms"
+  },
+  "failureReasons": [],
+  "users": [
+    {
+      "userId": 1,
+      "status": "successful",
+      "attempts": 1,
+      "durationLabel": "558ms",
+      "reason": "Returned 53 stored leads"
+    },
+    {
+      "userId": 2,
+      "status": "successful",
+      "attempts": 1,
+      "durationLabel": "261ms",
+      "reason": "Returned 53 stored leads"
+    }
+  ]
+}

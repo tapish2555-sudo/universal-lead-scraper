@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Saved Leads | Lead Scraper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand-lockup" href="/dashboard">
+                <span class="brand-mark small">LS</span>
+                <span>Lead Scraper</span>
+            </a>
+            <nav class="nav-list">
+                <a class="nav-link" href="/dashboard">Dashboard</a>
+                <a class="nav-link" href="/leads">Leads</a>
+                <a class="nav-link" href="/profile">Profile</a>
+                <a class="nav-link" href="/settings">Settings</a>
+                <a class="nav-link active" href="/saved-leads">Saved Leads</a>
+            </nav>
+            <button class="ghost-button logout-button" type="button" data-logout>Logout</button>
+        </aside>
+
+        <main class="workspace">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Saved Leads</p>
+                    <h1>Saved lead files</h1>
+                </div>
+                <div class="user-chip">
+                    <span id="userInitials">LS</span>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="userEmail">user@example.com</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="saved-leads-page-grid">
+                <div class="panel files-block">
+                    <div class="section-head">
+                        <div>
+                            <h2>Saved lead files</h2>
+                            <p id="fileListSummary" class="subtext compact">Loading saved files...</p>
+                        </div>
+                    </div>
+                    <div id="fileList" class="file-list">
+                        <span class="muted">Loading files...</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

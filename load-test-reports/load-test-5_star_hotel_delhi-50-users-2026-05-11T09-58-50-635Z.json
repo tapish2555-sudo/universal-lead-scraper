@@ -1,0 +1,317 @@
+{
+  "config": {
+    "users": 50,
+    "business": "5 star hotel",
+    "city": "delhi",
+    "baseUrl": "http://localhost:3000",
+    "timeoutMs": 1800000,
+    "staggerMs": 0
+  },
+  "summary": {
+    "successfulUsers": 50,
+    "unsuccessfulUsers": 0,
+    "totalTime": "3.0s"
+  },
+  "users": [
+    {
+      "userId": 1,
+      "status": "successful",
+      "durationLabel": "2.6s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 2,
+      "status": "successful",
+      "durationLabel": "899ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 3,
+      "status": "successful",
+      "durationLabel": "900ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 4,
+      "status": "successful",
+      "durationLabel": "899ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 5,
+      "status": "successful",
+      "durationLabel": "900ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 6,
+      "status": "successful",
+      "durationLabel": "901ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 7,
+      "status": "successful",
+      "durationLabel": "919ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 8,
+      "status": "successful",
+      "durationLabel": "909ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 9,
+      "status": "successful",
+      "durationLabel": "928ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 10,
+      "status": "successful",
+      "durationLabel": "944ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 11,
+      "status": "successful",
+      "durationLabel": "933ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 12,
+      "status": "successful",
+      "durationLabel": "949ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 13,
+      "status": "successful",
+      "durationLabel": "957ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 14,
+      "status": "successful",
+      "durationLabel": "974ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 15,
+      "status": "successful",
+      "durationLabel": "965ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 16,
+      "status": "successful",
+      "durationLabel": "980ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 17,
+      "status": "successful",
+      "durationLabel": "988ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 18,
+      "status": "successful",
+      "durationLabel": "995ms",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 19,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 20,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 21,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 22,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 23,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 24,
+      "status": "successful",
+      "durationLabel": "1.0s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 25,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 26,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 27,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 28,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 29,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 30,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 31,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 32,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 33,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 34,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 35,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 36,
+      "status": "successful",
+      "durationLabel": "1.1s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 37,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 38,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 39,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 40,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 41,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 42,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 43,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 44,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 45,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 46,
+      "status": "successful",
+      "durationLabel": "1.2s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 47,
+      "status": "successful",
+      "durationLabel": "1.3s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 48,
+      "status": "successful",
+      "durationLabel": "1.3s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 49,
+      "status": "successful",
+      "durationLabel": "1.3s",
+      "reason": "Returned 65 stored leads"
+    },
+    {
+      "userId": 50,
+      "status": "successful",
+      "durationLabel": "1.3s",
+      "reason": "Returned 65 stored leads"
+    }
+  ]
+}

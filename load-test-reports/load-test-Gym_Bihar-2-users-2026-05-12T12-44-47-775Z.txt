@@ -1,0 +1,17 @@
+Simple Load Test Report
+=======================
+Users requested: 2
+Concurrent users: 2
+Retries per user: 0
+Successful users: 2
+Unsuccessful users: 0
+Success rate: 100%
+Retried users: 0
+Average response time: 127ms
+P95 response time: 150ms
+Total test time: 150ms
+
+Users
+-----
+User 1: SUCCESSFUL | Time: 150ms | Reason: Returned 53 stored leads
+User 2: SUCCESSFUL | Time: 103ms | Reason: Returned 53 stored leads
